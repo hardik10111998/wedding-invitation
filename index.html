@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hardik & Yesha – February 11–12, 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Noto+Serif+Gujarati:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#FBF8F3; --paper:#FFFFFF; --sand:#F1EBE1;
+    --sage:#5E7360; --sage-dark:#3F5142; --sage-soft:#E3EAE1;
+    --blush:#E9CFC6; --blush-dark:#B9786A;
+    --ink:#2B2F2B; --muted:#6A6F68; --line:#E4DDD0; --gold:#B8935A;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-family:'Jost',system-ui,sans-serif;font-weight:300;color:var(--ink);background:var(--ivory);line-height:1.7;font-size:17px}
+  h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Nav ---------- */
+  nav{
+    position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+  .mono{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:var(--sage-dark);letter-spacing:1px;text-decoration:none;white-space:nowrap}
+  .mono i{color:var(--blush-dark);font-weight:400}
+  nav ul{list-style:none;display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+  nav ul::-webkit-scrollbar{display:none}
+  nav li a{
+    text-decoration:none;font-size:13px;font-weight:400;letter-spacing:2px;text-transform:uppercase;color:var(--muted);
+    padding:6px 0;border-bottom:1px solid transparent;white-space:nowrap;
+  }
+  nav li a:hover{color:var(--sage-dark);border-color:var(--sage)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;text-align:center;padding:84px 24px 76px;
+    background:
+      radial-gradient(ellipse at 50% 0%, #fff 0%, transparent 70%),
+      linear-gradient(180deg,var(--sage-soft) 0%,var(--ivory) 100%);
+  }
+  .botanical{position:absolute;top:0;width:260px;height:auto;opacity:.9;pointer-events:none}
+  .botanical.l{left:-20px}.botanical.r{right:-20px;transform:scaleX(-1)}
+  .eyebrow{font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--sage-dark);font-weight:400}
+  .blessing{font-family:'Noto Serif Gujarati',serif;font-size:16px;color:var(--blush-dark);margin-top:6px;line-height:2}
+  .names{
+    font-size:clamp(64px,13vw,140px);line-height:1;font-weight:400;color:var(--sage-dark);margin:18px 0 6px;
+  }
+  .names .amp{font-style:italic;color:var(--blush-dark);font-weight:400;padding:0 .12em}
+  .hero .date{font-size:15px;letter-spacing:4px;text-transform:uppercase;font-weight:400;margin-top:12px}
+  .hero .place{color:var(--muted);margin-top:4px}
+  .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  .btn{
+    display:inline-block;padding:13px 30px;border-radius:2px;text-decoration:none;font-size:13px;letter-spacing:2.5px;
+    text-transform:uppercase;font-weight:500;border:1px solid var(--sage-dark);transition:.2s;
+  }
+  .btn.primary{background:var(--sage-dark);color:#fff}
+  .btn.primary:hover{background:var(--sage)}
+  .btn.ghost{color:var(--sage-dark)}
+  .btn.ghost:hover{background:var(--sage-dark);color:#fff}
+
+  /* ---------- Countdown ---------- */
+  .countdown{display:flex;justify-content:center;gap:clamp(14px,4vw,44px);margin-top:48px}
+  .cd{min-width:64px}
+  .cd b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,7vw,64px);line-height:1;color:var(--sage-dark)}
+  .cd span{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- Sections ---------- */
+  section{padding:86px 0}
+  section.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .head{text-align:center;margin-bottom:48px}
+  .head .eyebrow{display:block;margin-bottom:6px}
+  .head h2{font-size:clamp(38px,6vw,56px);line-height:1.1;color:var(--sage-dark)}
+  .head .rule{width:60px;height:1px;background:var(--gold);margin:18px auto 0;position:relative}
+  .head .rule::after{content:"";position:absolute;left:50%;top:-3px;width:7px;height:7px;background:var(--gold);transform:translateX(-50%) rotate(45deg)}
+  .lead{max-width:640px;margin:0 auto;text-align:center;font-size:19px;color:var(--muted)}
+
+  /* Welcome */
+  .welcome .lead{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,28px);line-height:1.6;color:var(--ink);font-weight:400}
+
+  /* Families */
+  .families{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:8px}
+  .fam{background:var(--ivory);border:1px solid var(--line);padding:36px 28px;text-align:center}
+  .fam h3{font-size:14px;font-family:'Jost',sans-serif;letter-spacing:4px;text-transform:uppercase;font-weight:500;color:var(--blush-dark);margin-bottom:16px}
+  .fam p{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.3;color:var(--ink);font-weight:500}
+  .fam small{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:2px 0 16px}
+  .fam small:last-child{margin-bottom:0}
+
+  /* Schedule */
+  .day{margin-bottom:56px}
+  .day:last-child{margin-bottom:0}
+  .day-title{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:8px}
+  .day-title h3{font-size:34px;color:var(--sage-dark)}
+  .day-title span{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+  .ev{
+    display:grid;grid-template-columns:150px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start;
+  }
+  .ev:last-child{border-bottom:0}
+  .ev .t{font-family:'Cormorant Garamond',serif;font-size:36px;line-height:1;color:var(--blush-dark);font-weight:500}
+  .ev .t small{font-family:'Jost',sans-serif;font-size:12px;letter-spacing:3px;margin-left:4px;color:var(--muted)}
+  .ev h4{font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.15;font-weight:500;color:var(--ink)}
+  .ev .where{font-size:15px;color:var(--muted);margin-top:2px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .chip{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:1px;padding:5px 14px 5px 8px;border:1px solid var(--line);border-radius:30px;background:var(--paper)}
+  .dot{width:14px;height:14px;border-radius:50%;border:1px solid #cfc6b4;display:inline-block}
+  .dot.white{background:#fff}.dot.cream{background:#F1E3C0}.dot.yellow{background:#F5C518}
+
+  /* Venues */
+  .venues{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .venue{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
+  .venue .map{height:230px;background:var(--sand);border-bottom:1px solid var(--line)}
+  .venue .map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.8)}
+  .venue .body{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+  .tag{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--blush-dark);font-weight:500}
+  .venue h3{font-size:34px;line-height:1.15;margin:6px 0 4px;color:var(--sage-dark)}
+  .venue .addr{color:var(--muted);font-size:15px}
+  .venue .row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:22px}
+  .venue .row img{width:92px;height:auto;display:block;border:1px solid var(--line);padding:4px;background:#fff}
+  .venue .row .btn{padding:11px 20px;font-size:12px}
+  .qr-note{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:4px;text-align:center}
+
+  /* Dress code */
+  .dress{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:760px;margin:0 auto}
+  .dc{text-align:center;padding:34px 24px;background:var(--ivory);border:1px solid var(--line)}
+  .dc .sw{display:flex;justify-content:center;margin-bottom:16px}
+  .dc .sw i{width:46px;height:46px;border-radius:50%;border:1px solid #d6cdbb;margin:0 -6px;display:block}
+  .dc h4{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:500;color:var(--sage-dark)}
+  .dc p{font-size:15px;color:var(--muted)}
+
+  /* Footer */
+  footer{background:var(--sage-dark);color:#E9EFE7;text-align:center;padding:76px 24px 60px}
+  footer .names{color:#fff;font-size:clamp(48px,9vw,84px);margin:0 0 10px}
+  footer .names .amp{color:var(--blush)}
+  footer p{letter-spacing:4px;text-transform:uppercase;font-size:13px;font-weight:400}
+  footer .love{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;letter-spacing:0;text-transform:none;margin-top:28px;color:var(--blush)}
+  footer .fine{margin-top:26px;font-size:12px;letter-spacing:2px;opacity:.7}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:760px){
+    body{font-size:16px}
+    section{padding:60px 0}
+    nav .mono{font-size:20px}
+    nav ul{gap:18px}
+    .hero{padding:56px 18px 56px}
+    .botanical{width:150px}
+    .families,.venues,.dress{grid-template-columns:1fr}
+    .ev{grid-template-columns:1fr;gap:6px;padding:22px 0}
+    .ev .t{font-size:32px}
+    .day-title{flex-direction:column;gap:2px}
+    .venue .body{padding:24px 20px 26px}
+    .venue .row{flex-wrap:wrap}
+    .fam p{font-size:23px}
+  }
+  @media (max-width:560px){
+    .botanical{width:84px;opacity:.75}
+    .botanical.l{left:-26px}.botanical.r{right:-26px}
+    .eyebrow{letter-spacing:3px}
+    .names{font-size:68px;line-height:1.02}
+    .names .amp{display:block;font-size:.55em;line-height:1}
+    .countdown{gap:12px}
+    .cd{min-width:0}
+    nav ul{gap:16px}
+    nav li a{font-size:11px;letter-spacing:1.5px}
+  }
+
+  /* ---------- Print ---------- */
+  @page{size:A4;margin:10mm}
+  @media print{
+    body{background:#fff;font-size:14px}
+    nav,.btns,.countdown,.venue .map,.venue .row .btn,.botanical{display:none !important}
+    section{padding:26px 0;break-inside:avoid}
+    .hero{padding:30px 0}
+    .ev,.fam,.venue,.dc{break-inside:avoid}
+    .venues{gap:14px}.venue .body{padding:16px}
+    footer{padding:30px 0;background:#fff;color:var(--sage-dark)}
+    footer .names{color:var(--sage-dark)}
+    a{text-decoration:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- Reusable botanical line art -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="leafy">
+      <path d="M10 0 C40 80 20 180 70 290" fill="none" stroke="#5E7360" stroke-width="1.6" stroke-linecap="round"/>
+      <g fill="#8FA68F" stroke="#5E7360" stroke-width="1">
+        <path d="M24 50 C48 38 66 44 76 60 C54 70 36 66 24 50Z"/>
+        <path d="M20 40 C4 30 -6 14 -4 0 C14 8 24 22 20 40Z" fill="#B7C7B5"/>
+        <path d="M34 100 C58 92 78 98 90 114 C66 124 46 118 34 100Z" fill="#B7C7B5"/>
+        <path d="M30 118 C14 108 6 92 8 78 C26 84 36 100 30 118Z"/>
+        <path d="M40 160 C62 154 84 160 94 176 C70 184 52 178 40 160Z"/>
+        <path d="M46 180 C30 170 24 156 28 142 C44 148 52 164 46 180Z" fill="#B7C7B5"/>
+        <path d="M58 226 C78 222 98 228 106 244 C84 250 68 242 58 226Z" fill="#B7C7B5"/>
+        <path d="M62 244 C48 236 42 222 46 210 C60 214 68 230 62 244Z"/>
+      </g>
+      <g fill="#E9CFC6" stroke="#B9786A" stroke-width="1">
+        <circle cx="12" cy="8" r="6"/><circle cx="52" cy="140" r="5"/><circle cx="84" cy="270" r="5"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="mono" href="#top">H<i>&amp;</i>Y</a>
+    <ul>
+      <li><a href="#welcome">Welcome</a></li>
+      <li><a href="#families">Families</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#venues">Venues</a></li>
+      <li><a href="#dress">Dress Code</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="botanical l" viewBox="-10 -10 130 310" aria-hidden="true"><use href="#leafy"/></svg>
+  <svg class="botanical r" viewBox="-10 -10 130 310" aria-hidden="true"><use href="#leafy"/></svg>
+
+  <div class="eyebrow">Together with their families</div>
+  <div class="blessing">॥ શ્રી ગણેશાય નમઃ ॥</div>
+  <h1 class="names">Hardik <span class="amp">&amp;</span> Yesha</h1>
+  <div class="date">February 11 – 12, 2027</div>
+  <div class="place">Ahmedabad &amp; Gandhinagar, Gujarat</div>
+
+  <div class="btns">
+    <a class="btn primary" href="#schedule">View Schedule</a>
+    <a class="btn ghost" href="#venues">Find Venues</a>
+  </div>
+
+  <div class="countdown" aria-label="Countdown to the celebrations">
+    <div class="cd"><b id="d">–</b><span>Days</span></div>
+    <div class="cd"><b id="h">–</b><span>Hours</span></div>
+    <div class="cd"><b id="m">–</b><span>Minutes</span></div>
+    <div class="cd"><b id="s">–</b><span>Seconds</span></div>
+  </div>
+</header>
+
+<section class="welcome" id="welcome">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Wedding Invitation</span><h2>You’re Invited</h2><div class="rule"></div></div>
+    <p class="lead">
+      With the blessings of our Kuldevi, Shri Brahmani Mata, and the grace of the Almighty, we joyfully invite you
+      and your family to celebrate the wedding of Hardik and Yesha, and to bless the newlyweds on this auspicious occasion.
+    </p>
+  </div>
+</section>
+
+<section class="alt" id="families">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">With Love &amp; Blessings</span><h2>Our Families</h2><div class="rule"></div></div>
+    <div class="families">
+      <div class="fam">
+        <h3>Groom’s Family</h3>
+        <p>Ashokbhai Natvarlal Prajapati</p><small>Father of the groom</small>
+        <p>Vinaben Ashokbhai Prajapati</p><small>Mother of the groom</small>
+      </div>
+      <div class="fam">
+        <h3>Bride’s Family</h3>
+        <p>Yogeshbhai Kanjibhai Prajapati</p><small>Father of the bride</small>
+        <p>Asmitaben Yogeshbhai Prajapati</p><small>Mother of the bride</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Two Days of Celebration</span><h2>Schedule of Events</h2><div class="rule"></div></div>
+
+    <div class="day">
+      <div class="day-title"><h3>Thursday</h3><span>February 11, 2027</span></div>
+      <div class="ev">
+        <div class="t">11:00<small>AM</small></div>
+        <div>
+          <h4>Ganesh Sthapana</h4>
+          <div class="where">Nirman Satva, Adalaj</div>
+          <div class="chips"><span class="chip"><i class="dot white"></i><i class="dot cream" style="margin-left:-8px"></i>Dress code: White / Cream</span></div>
+        </div>
+      </div>
+      <div class="ev">
+        <div class="t">4:00<small>PM</small></div>
+        <div>
+          <h4>Haldi Ceremony</h4>
+          <div class="where">Nirman Satva, Adalaj</div>
+          <div class="chips"><span class="chip"><i class="dot yellow"></i>Dress code: Yellow</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-title"><h3>Friday</h3><span>February 12, 2027</span></div>
+      <div class="ev">
+        <div class="t">5:00<small>PM</small></div>
+        <div>
+          <h4>Handshake</h4>
+          <div class="where">KeshavAmrut Farm, Bhat</div>
+        </div>
+      </div>
+      <div class="ev">
+        <div class="t">7:00<small>PM</small></div>
+        <div>
+          <h4>Wedding Ceremony</h4>
+          <div class="where">KeshavAmrut Farm, Bhat</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="venues">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Where to Find Us</span><h2>Venues</h2><div class="rule"></div></div>
+    <div class="venues">
+
+      <article class="venue">
+        <div class="map">
+          <iframe title="Nirman Satva map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=23.1621092%2C72.5866597&amp;z=15&amp;output=embed"></iframe>
+        </div>
+        <div class="body">
+          <div class="tag">February 11 · Ganesh Sthapana &amp; Haldi</div>
+          <h3>Nirman Satva</h3>
+          <div class="addr">Adalaj, Gandhinagar, Gujarat</div>
+          <div class="row">
+            <a class="btn ghost" target="_blank" rel="noopener" href="https://maps.app.goo.gl/q1KgyniGUx8k34DRA">Get Directions</a>
+            <div><img src="qr_11feb.png" alt="Scan for Nirman Satva location"><div class="qr-note">Scan</div></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="venue">
+        <div class="map">
+          <iframe title="KeshavAmrut Farm map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=KeshavAmrut%20Farm%2C%20Tapovan%20Cir%2C%20GIDC%20Bhat%2C%20Bhat%2C%20Ahmedabad%2C%20Gujarat%20382421&amp;z=15&amp;output=embed"></iframe>
+        </div>
+        <div class="body">
+          <div class="tag">February 12 · Handshake &amp; Wedding</div>
+          <h3>KeshavAmrut Farm</h3>
+          <div class="addr">Tapovan Cir, GIDC Bhat, Bhat,<br>Ahmedabad, Gujarat 382421</div>
+          <div class="row">
+            <a class="btn ghost" target="_blank" rel="noopener" href="https://maps.app.goo.gl/DNBbAaNEWCoR44vMA">Get Directions</a>
+            <div><img src="qr_12feb.png" alt="Scan for KeshavAmrut Farm location"><div class="qr-note">Scan</div></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="dress">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">What to Wear</span><h2>Dress Code</h2><div class="rule"></div></div>
+    <div class="dress">
+      <div class="dc">
+        <div class="sw"><i style="background:#fff"></i><i style="background:#F1E3C0"></i></div>
+        <h4>White &amp; Cream</h4>
+        <p>Ganesh Sthapana<br>Thursday, February 11 · 11:00 AM</p>
+      </div>
+      <div class="dc">
+        <div class="sw"><i style="background:#F5C518"></i></div>
+        <h4>Yellow</h4>
+        <p>Haldi Ceremony<br>Thursday, February 11 · 4:00 PM</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2 class="names">Hardik <span class="amp">&amp;</span> Yesha</h2>
+  <p>February 11 – 12, 2027</p>
+  <div class="love">With love – Natvarlal Babaldas Prajapati Family</div>
+  <div class="fine">Your presence will make our celebration truly special.</div>
+</footer>
+
+<script>
+  // Counts down to the Ganesh Sthapana, 11 Feb 2027, 11:00 AM IST
+  (function(){
+    var target = new Date('2027-02-11T11:00:00+05:30').getTime();
+    var ids = {d:document.getElementById('d'),h:document.getElementById('h'),m:document.getElementById('m'),s:document.getElementById('s')};
+    function tick(){
+      var diff = Math.max(0, target - Date.now());
+      var s = Math.floor(diff/1000);
+      ids.d.textContent = Math.floor(s/86400);
+      ids.h.textContent = String(Math.floor(s%86400/3600)).padStart(2,'0');
+      ids.m.textContent = String(Math.floor(s%3600/60)).padStart(2,'0');
+      ids.s.textContent = String(s%60).padStart(2,'0');
+    }
+    tick(); setInterval(tick,1000);
+  })();
+</script>
+</body>
+</html>
